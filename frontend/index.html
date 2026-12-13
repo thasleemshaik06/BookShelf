@@ -1,0 +1,306 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BOOKSHELF | Online Book Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="header-left">
+
+        <!-- MENU ICON -->
+        <button id="filterBtn" class="filter-btn" aria-label="Open filters">
+            ☰
+        </button>
+
+        <!-- BOOKSHELF LOGO -->
+        <a href="#home" class="logo">
+            <img src="images/logo.svg" alt="BOOKSHELF Logo">
+        </a>
+
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#originals">Originals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ACCOUNT BUTTONS -->
+     <!-- ACCOUNT BUTTONS -->
+<div class="header-buttons">
+
+    <span id="welcomeUser"></span>
+
+    <a href="login.html" class="login-btn">Login</a>
+
+    <a href="signup.html" class="signup-btn">Sign Up</a>
+
+    <button class="logout-btn" id="logoutBtn" style="display:none;">
+        Logout
+    </button>
+    <a href="cart.html" class="cart-btn" id="cartBtn">
+    🛒 <span id="cartCount">0</span>
+</a>
+
+</div>
+
+</header>
+
+    <!-- DARK OVERLAY -->
+    <div id="overlay" class="overlay"></div>
+
+
+    <!-- FILTER SIDEBAR -->
+    <aside id="filterDashboard" class="filter-dashboard">
+
+        <div class="dashboard-header">
+            <h2>Discover Books</h2>
+
+            <button id="closeFilter" class="close-btn">
+                &times;
+            </button>
+        </div>
+
+        <!-- BOOK FORMAT -->
+        <div class="filter-section">
+
+            <h3>Book Format</h3>
+
+            <label>
+                <input type="checkbox" value="Physical Books" class="format-filter">
+                Physical Books
+            </label>
+
+            <label>
+                <input type="checkbox" value="E-Books" class="format-filter">
+                E-Books
+            </label>
+
+        </div>
+
+
+        <!-- BOOK CATEGORIES -->
+        <div class="filter-section">
+
+            <h3>Categories</h3>
+
+            <div id="categoryFilters">
+
+                <label><input type="checkbox" value="Fiction"> Fiction</label>
+                <label><input type="checkbox" value="Novels"> Novels</label>
+                <label><input type="checkbox" value="Non-Fiction"> Non-Fiction</label>
+                <label><input type="checkbox" value="Study Books"> Study Books</label>
+                <label><input type="checkbox" value="Kids"> Kids</label>
+                <label><input type="checkbox" value="Comics"> Comics</label>
+                <label><input type="checkbox" value="Devotional"> Devotional</label>
+                <label><input type="checkbox" value="Horror"> Horror</label>
+                <label><input type="checkbox" value="Funny & Humor"> Funny & Humor</label>
+                <label><input type="checkbox" value="Love & Romance"> Love & Romance</label>
+                <label><input type="checkbox" value="Inspirational"> Inspirational</label>
+                <label><input type="checkbox" value="Biography & Autobiography"> Biography & Autobiography</label>
+                <label><input type="checkbox" value="Mystery & Thriller"> Mystery & Thriller</label>
+                <label><input type="checkbox" value="Science Fiction & Fantasy"> Science Fiction & Fantasy</label>
+                <label><input type="checkbox" value="History & Culture"> History & Culture</label>
+                <label><input type="checkbox" value="Poetry"> Poetry</label>
+                <label><input type="checkbox" value="Programming & Technology"> Programming & Technology</label>
+                <label><input type="checkbox" value="Business & Finance"> Business & Finance</label>
+                <label><input type="checkbox" value="Cooking & Food"> Cooking & Food</label>
+                <label><input type="checkbox" value="Travel & Adventure"> Travel & Adventure</label>
+                <label><input type="checkbox" value="Language & Communication"> Language & Communication</label>
+                <label><input type="checkbox" value="Competitive Exams"> Competitive Exams</label>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRICE FILTER -->
+        <div class="filter-section">
+
+            <h3>Price Range</h3>
+
+            <label><input type="radio" name="price" value="0-200"> ₹0 - ₹200</label>
+            <label><input type="radio" name="price" value="200-500"> ₹200 - ₹500</label>
+            <label><input type="radio" name="price" value="500-1000"> ₹500 - ₹1000</label>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-actions">
+
+            <button id="applyFilters" class="apply-btn">
+                Apply Filters
+            </button>
+
+            <button id="clearFilters" class="clear-btn">
+                Clear All
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-tagline">YOUR WORLD OF STORIES</p>
+
+                <h1>
+                    Every Book Opens
+                    <span>A New World.</span>
+                </h1>
+
+                <p>
+                    Discover your next favourite story.
+                    Explore physical books and e-books
+                    all in one beautiful place.
+                </p>
+
+                <a href="#books" class="explore-btn">
+                    Explore Books
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <span>📚</span>
+                <div class="hero-decoration">READ • DREAM • DISCOVER</div>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by book title, author or category..."
+                >
+
+                <button id="searchBtn">Search</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED BOOKS -->
+        <section id="books" class="books-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="small-heading">HANDPICKED FOR YOU</p>
+                    <h2>Explore Our Books</h2>
+                    <p class="section-description">
+                        Find stories, knowledge and inspiration.
+                    </p>
+                </div>
+
+                <select id="sortBooks">
+                    <option value="default">Sort By</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                </select>
+
+            </div>
+
+            <div id="activeFilters" class="active-filters"></div>
+
+            <div id="bookContainer" class="book-grid">
+                <p class="empty-message">Loading books...</p>
+            </div>
+
+        </section>
+
+
+        <!-- BOOKSHELF ORIGINALS -->
+        <section id="originals" class="originals-section">
+
+            <div class="originals-content">
+
+                <p>EXCLUSIVE COLLECTION</p>
+
+                <h2>BOOKSHELF Originals</h2>
+
+                <p>
+                    Discover original stories and books
+                    created by independent authors.
+                </p>
+
+                <a href="#books" class="originals-btn">
+                    Explore Originals
+                </a>
+
+            </div>
+
+            <div class="originals-icon">✍️</div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+
+            <p class="small-heading">OUR STORY</p>
+
+            <h2>Welcome to BOOKSHELF</h2>
+
+            <p>
+                BOOKSHELF brings readers and authors together.
+                Explore physical books, discover digital reads
+                and enjoy a world of stories in one place.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>BOOKSHELF</h2>
+
+        <p>A World of Stories, One Bookshelf.</p>
+
+        <p>© 2026 BOOKSHELF. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
